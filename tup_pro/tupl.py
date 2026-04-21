@@ -1,0 +1,5 @@
+ath=(1,2,3,4,5, True)
+print(ath)
+print(type(ath))
+print(len(ath))
+print(ath[3])
